@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artuç Oto Galeri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Artuç Oto</a>
+  <button id="menuBtn" aria-label="Menüyü aç">☰</button>
+  <nav id="menu">
+    <a href="#araclar">Araçlar</a>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#iletisim">İletişim</a>
+    <button id="temaBtn">Koyu tema</button>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>İkinci el aracınız Artuç Oto’da</h1>
+    <p>Ekspertizli araçlar, açık fiyat, takas imkânı.</p>
+    <a class="btn" href="#araclar">Araçlara bak</a>
+  </section>
+
+  <section id="araclar">
+    <h2>Satıştaki araçlar</h2>
+    <div class="filtreler">
+      <button class="filtre aktif" data-tur="hepsi">Hepsi</button>
+      <button class="filtre" data-tur="sedan">Sedan</button>
+      <button class="filtre" data-tur="hatchback">Hatchback</button>
+      <button class="filtre" data-tur="suv">SUV</button>
+    </div>
+    <div class="kartlar">
+      <article class="kart" data-tur="sedan">
+        <figure><img src="img/beyaz.svg" alt="Fiat Egea 1.4 temsili görseli"><figcaption>Temsili görsel</figcaption></figure>
+        <h3>Fiat Egea 1.4</h3>
+        <p>2021 · 62.000 km · Benzin</p>
+        <p class="fiyat">765.000 TL</p>
+      </article>
+      <article class="kart" data-tur="hatchback">
+        <figure><img src="img/kirmizi.svg" alt="Renault Clio 1.0 temsili görseli"><figcaption>Temsili görsel</figcaption></figure>
+        <h3>Renault Clio 1.0</h3>
+        <p>2022 · 38.000 km · Benzin</p>
+        <p class="fiyat">890.000 TL</p>
+      </article>
+      <article class="kart" data-tur="suv">
+        <figure><img src="img/mavi.svg" alt="Dacia Duster 1.5 temsili görseli"><figcaption>Temsili görsel</figcaption></figure>
+        <h3>Dacia Duster 1.5</h3>
+        <p>2020 · 81.000 km · Dizel</p>
+        <p class="fiyat">1.050.000 TL</p>
+      </article>
+      <article class="kart" data-tur="sedan">
+        <figure><img src="img/gri.svg" alt="Toyota Corolla 1.5 temsili görseli"><figcaption>Temsili görsel</figcaption></figure>
+        <h3>Toyota Corolla 1.5</h3>
+        <p>2021 · 54.000 km · Benzin</p>
+        <p class="fiyat">1.180.000 TL</p>
+      </article>
+      <article class="kart" data-tur="hatchback">
+        <figure><img src="img/beyaz.svg" alt="Volkswagen Polo 1.0 temsili görseli"><figcaption>Temsili görsel</figcaption></figure>
+        <h3>Volkswagen Polo 1.0</h3>
+        <p>2020 · 70.000 km · Benzin</p>
+        <p class="fiyat">920.000 TL</p>
+      </article>
+      <article class="kart" data-tur="suv">
+        <figure><img src="img/gri.svg" alt="Peugeot 2008 1.2 temsili görseli"><figcaption>Temsili görsel</figcaption></figure>
+        <h3>Peugeot 2008 1.2</h3>
+        <p>2022 · 41.000 km · Benzin</p>
+        <p class="fiyat">1.250.000 TL</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="hakkimizda">
+    <h2>Hakkımızda</h2>
+    <p>Artuç Oto, İzmir’de ikinci el araç alım satımı yapan küçük bir aile işletmesidir.</p>
+    <h2>Sık sorulan sorular</h2>
+    <button class="soru">Takas yapıyor musunuz?</button>
+    <p class="cevap">Evet, aracınızı gördükten sonra teklif veriyoruz.</p>
+    <button class="soru">Araçların ekspertiz raporu var mı?</button>
+    <p class="cevap">Her araç için rapor galeride görülebilir.</p>
+    <button class="soru">Kredi ile alabilir miyim?</button>
+    <p class="cevap">Banka kredisi için gerekli belgelerde yardımcı oluyoruz.</p>
+  </section>
+
+  <section id="iletisim">
+    <h2>Teklif alın</h2>
+    <form id="form" action="islem.php" method="POST" novalidate>
+      <label for="ad">Ad soyad</label>
+      <input type="text" id="ad" name="ad">
+      <small id="adHata"></small>
+      <label for="eposta">E-posta</label>
+      <input type="email" id="eposta" name="eposta">
+      <small id="epostaHata"></small>
+      <label for="mesaj">Mesajınız</label>
+      <textarea id="mesaj" name="mesaj" rows="4" maxlength="200"></textarea>
+      <span id="sayac">0 / 200</span>
+      <small id="mesajHata"></small>
+      <button class="btn" type="submit">Gönder</button>
+    </form>
+  </section>
+</main>
+<footer>
+  <address>Artuç Oto Galeri, Konak / İzmir (örnek adres)<br>info@artucoto.example</address>
+  <p>© 2026 Web Tasarımı dersi ödevi</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
